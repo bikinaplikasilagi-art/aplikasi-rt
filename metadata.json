@@ -1,0 +1,6 @@
+{
+  "name": "RT Digital",
+  "description": "Platform Manajemen RT Modern berbasis web untuk mempermudah administrasi, iuran, persuratan, pengaduan, dan polling warga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
